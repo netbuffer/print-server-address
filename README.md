@@ -19,7 +19,6 @@
 ## 📦 安装
 
 ```xml
-<!-- https://mvnrepository.com/artifact/cn.netbuffer/print-server-address -->
 <dependency>
     <groupId>cn.netbuffer</groupId>
     <artifactId>print-server-address</artifactId>
@@ -27,9 +26,20 @@
 </dependency>
 ```
 
-### 从 GitHub 仓库获取（Maven Central 之外的渠道）
+> 📌 **查最新版本，官方地址**
+>
+> - 仓库元数据（最权威、实时更新）：<https://repo1.maven.org/maven2/cn/netbuffer/print-server-address/maven-metadata.xml>
+> - Sonatype 官方门户：<https://central.sonatype.com/artifact/cn.netbuffer/print-server-address/versions>
+>
+> `mvnrepository.com` 这类目录站**不是 Sonatype 官方服务**，它们是靠爬虫抓取中央仓库的第三方站点，
+> 新版本普遍滞后数小时到数天；Sonatype 自己的搜索索引也有重建延迟。
+> 某个版本在目录站看不到，并不代表没发布——以上面两个地址为准。
+
+### 从 GitHub 仓库获取（备用渠道）
 
 每次发布 `v*` tag 时，CI 会自动把 jar 发布到 GitHub Release、GitHub Packages 以及 gh-pages 分支上的 Maven 仓库。
+
+> 这些渠道不经过中央仓库的索引，发布后**立即可用**。如果 Maven Central 刚发版、而你的镜像源还没同步到新版本，可以先用下面的 gh-pages 仓库顶上。
 
 #### 方式一：gh-pages Maven 仓库（免登录，推荐） ✅
 
