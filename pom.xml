@@ -132,6 +132,7 @@
                 <extensions>true</extensions>
                 <configuration>
                     <publishingServerId>central</publishingServerId>
+                    <!--校验通过后自动发布上线，供 CI 打 tag 时无人值守发布-->
                     <autoPublish>true</autoPublish>
                     <waitUntil>published</waitUntil>
                 </configuration>
