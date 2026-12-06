@@ -1,7 +1,7 @@
 # 🖨️ print-server-address
 
 ![Maven Central](https://img.shields.io/maven-central/v/cn.netbuffer/print-server-address)
-![Version](https://img.shields.io/badge/version-4.0.0-blue)
+![Version](https://img.shields.io/badge/version-4.0.1-blue)
 ![JDK](https://img.shields.io/badge/JDK-8%2B-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.x%20%7C%203.x%20%7C%204.x-brightgreen)
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue)
@@ -23,7 +23,7 @@
 <dependency>
     <groupId>cn.netbuffer</groupId>
     <artifactId>print-server-address</artifactId>
-    <version>4.0.0</version>
+    <version>4.0.1</version>
 </dependency>
 ```
 
@@ -46,7 +46,7 @@
 <dependency>
     <groupId>cn.netbuffer</groupId>
     <artifactId>print-server-address</artifactId>
-    <version>4.0.0</version>
+    <version>4.0.1</version>
 </dependency>
 ```
 
@@ -79,7 +79,7 @@
 <dependency>
     <groupId>cn.netbuffer</groupId>
     <artifactId>print-server-address</artifactId>
-    <version>4.0.0</version>
+    <version>4.0.1</version>
 </dependency>
 ```
 
